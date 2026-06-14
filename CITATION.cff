@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the PROSE-APEX paper."
+title: "SimCXL extension and CEFE/PPU-APEX RTL for PROSE-APEX"
+abstract: "SimCXL simulator extension and synthesizable CEFE/PPU-APEX RTL for causal endpoint admission of KV-cache promotion over non-preemptive CXL, reproducing the artifact results of the PROSE-APEX paper."
+# Author information withheld for double-blind review.
+authors:
+  - name: "Anonymous (under double-blind review)"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: conference-paper
+  title: "PROSE-APEX: Causal Endpoint Admission for KV-Cache Promotion over Non-Preemptive CXL"
+  authors:
+    - name: "Anonymous (under double-blind review)"
+  collection-title: "Proceedings of the 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA)"
+  year: 2027
